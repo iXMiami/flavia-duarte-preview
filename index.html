@@ -23,26 +23,72 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
 .cta{display:inline-block;padding:18px 34px;background:#3B322C;color:#FFFFFF;font-size:15px;text-decoration:none}
 .cta2{display:inline-block;padding:17px 0;color:#3B322C;font-size:15px;text-decoration:none;border-bottom:1px solid #3B322C}
 </style>
+<style>
+@media (max-width: 760px){
+  .wrap{padding:0 22px!important}
+  .hero{height:auto!important;display:flex;flex-direction:column;overflow:visible!important}
+  .hero .nav{order:0;padding-top:20px!important;padding-bottom:20px!important}
+  .hero .nl{display:none}
+  .hero-name{order:1;position:static!important;margin:8px 0 22px!important;padding:0 18px;font-size:23vw!important;line-height:.88!important}
+  .hero-name .ln:nth-child(2)>span{padding-left:10vw!important}
+  .hero-img{order:2;position:static!important;width:100%!important;min-width:0!important;height:118vw!important}
+  .hero-txt{order:3;position:static!important;max-width:none!important;padding:28px 22px 8px}
+  .hero-txt p{font-size:17px!important}
+  .intro{grid-template-columns:1fr!important;padding-top:88px!important;padding-bottom:88px!important;gap:28px!important}
+  .intro>*{grid-column:auto!important;margin-top:0!important}
+  .intro>p.bd{font-size:31px!important}
+  .intro>img{height:120vw!important}
+  [style*="padding: 170px 0"],[style*="padding: 180px 0"]{padding-top:88px!important;padding-bottom:88px!important}
+  [style*="padding-bottom: 170px"]{padding-bottom:88px!important}
+  h2.bd{font-size:38px!important}
+  #metodo .wrap{gap:36px!important}
+  .pill .bd{font-size:30px!important}
+  .qgrid{grid-template-columns:1fr!important}.qgrid>*{grid-column:auto!important;gap:32px!important}
+  .qgrid blockquote{font-size:28px!important;min-height:7em!important}
+  #historia-demo,#ad-demo{width:100%!important;height:auto!important;padding:24px 18px 28px!important;gap:18px!important}
+  #historia-demo h2,#ad-demo h2{font-size:26px!important}
+  #historia-demo>div:first-child,#ad-demo>div:first-child{flex-wrap:wrap;gap:14px}
+  #historia-demo>div:nth-child(2){flex:none!important;height:640px}
+  #h-track>div{grid-template-columns:1fr!important;grid-template-rows:270px 1fr}
+  #h-track>div>img{order:-1;height:270px!important}
+  #h-track>div>div{padding:22px!important;gap:12px}
+  #h-track>div>div>p:first-child{font-size:56px!important}
+  #h-track>div>div>div>p:first-child{font-size:34px!important}
+  #h-track>div>div>div>p{font-size:15px!important}
+  #historia-demo>div:nth-child(3),#ad-demo>div:nth-child(3){flex-wrap:wrap;gap:8px}
+  #ad-demo>div:nth-child(2){flex:none!important;height:560px}
+  #ad-demo>div:nth-child(2)>div>img+div{width:calc(50% - 14px)!important;margin:8px!important;padding:12px!important}
+  #ad-demo>div:nth-child(2)>div>img+div p:first-child{font-size:30px!important}
+  #ad-demo>div:nth-child(2)>div>img+div p+p{font-size:12px!important;line-height:1.5!important}
+  [style*="position: sticky"]{border-radius:20px!important;min-height:0!important}
+  [style*="position: sticky"]>div:first-child{padding:26px!important;gap:16px!important}
+  [style*="position: sticky"]>img{min-height:300px!important;max-height:300px}
+  [style*="position: sticky"] p.bd{font-size:36px!important}
+  #comece p.bd{font-size:24vw!important}
+  #comece form{flex:1 1 auto!important}
+  .footname{font-size:16vw!important;white-space:normal!important}
+}
+</style>
 </head>
 <body>
 <div style="width: 100%; background: #FFFFFF; font-family: 'Instrument Sans', sans-serif; color: #3B322C; overflow-x: clip">
 
-  <div style="position: relative; height: 920px; isolation: isolate; overflow: hidden">
-    <div class="wrap" style="position: relative; z-index: 3; display: flex; justify-content: space-between; align-items: center; padding-top: 32px; padding-bottom: 32px; gap: 24px; flex-wrap: wrap">
+  <div class="hero" style="position: relative; height: 920px; isolation: isolate; overflow: hidden">
+    <div class="wrap nav" style="position: relative; z-index: 3; display: flex; justify-content: space-between; align-items: center; padding-top: 32px; padding-bottom: 32px; gap: 24px; flex-wrap: wrap">
       <p class="bd" style="margin: 0; font-size: 20px">FD</p>
       <div style="display: flex; gap: 36px; flex-wrap: wrap; font-size: 15px">
-        <a href="#historia" style="text-decoration: none">História</a>
-        <a href="#metodo" style="text-decoration: none">Método</a>
-        <a href="#formatos" style="text-decoration: none">Formatos</a>
+        <a href="#historia" class="nl" style="text-decoration: none">História</a>
+        <a href="#metodo" class="nl" style="text-decoration: none">Método</a>
+        <a href="#formatos" class="nl" style="text-decoration: none">Formatos</a>
         <a href="#comece" style="text-decoration: none; border-bottom: 1px solid #3B322C">Entrar no Club</a>
       </div>
     </div>
-    <img src="img/white.jpg" alt="Flavia Duarte sorrindo, de blusa branca, com a mão no queixo" style="position: absolute; z-index: 0; top: 0; left: 56%; width: 38%; min-width: 300px; height: 100%; object-fit: cover; object-position: 50% 22%">
-    <h1 class="bd" style="position: absolute; z-index: 2; left: 40px; right: 40px; top: 210px; margin: 0; font-size: clamp(120px, 18.5vw, 290px); line-height: 0.86; font-weight: 400; letter-spacing: -0.045em; color: #3B322C">
+    <img class="hero-img" src="img/white.jpg" alt="Flavia Duarte sorrindo, de blusa branca, com a mão no queixo" style="position: absolute; z-index: 0; top: 0; left: 56%; width: 38%; min-width: 300px; height: 100%; object-fit: cover; object-position: 50% 22%">
+    <h1 class="bd hero-name" style="position: absolute; z-index: 2; left: 40px; right: 40px; top: 210px; margin: 0; font-size: clamp(120px, 18.5vw, 290px); line-height: 0.86; font-weight: 400; letter-spacing: -0.045em; color: #3B322C">
       <span class="ln"><span>Flavia</span></span>
       <span class="ln"><span style="padding-left: 22vw">Duarte</span></span>
     </h1>
-    <div style="position: absolute; z-index: 3; left: 56px; bottom: 72px; max-width: 420px; display: flex; flex-direction: column; gap: 28px">
+    <div class="hero-txt" style="position: absolute; z-index: 3; left: 56px; bottom: 72px; max-width: 420px; display: flex; flex-direction: column; gap: 28px">
       <p style="margin: 0; font-size: 19px; line-height: 1.55">Você cuida de todo mundo. Aqui, alguém cuida de você. Mentoria e encontros semanais para mulheres que decidiram se incluir na própria lista.</p>
       <div style="display: flex; gap: 28px; align-items: center; flex-wrap: wrap">
         <a href="#formatos" class="cta">Conhecer o Club</a>
@@ -51,7 +97,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
     </div>
   </div>
 
-  <div class="wrap" style="padding-top: 170px; padding-bottom: 170px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 28px; align-items: start">
+  <div class="wrap intro" style="padding-top: 170px; padding-bottom: 170px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 28px; align-items: start">
     <p class="bd" style="grid-column: 2 / span 9; margin: 0; font-size: clamp(36px, 3.9vw, 58px); line-height: 1.14; font-weight: 400; letter-spacing: -0.01em">Você não precisa escolher entre cuidar de quem ama e cuidar de você. Quem se cuida, cuida melhor. Quem se escolhe, dá com mais amor.</p>
     <img src="img/couch.jpg" alt="Flavia sorrindo em um sofá claro" style="grid-column: 2 / span 4; width: 100%; height: 600px; object-fit: cover; object-position: 50% 20%; margin-top: 96px">
     <div style="grid-column: 7 / span 5; margin-top: 220px; display: flex; flex-direction: column; gap: 22px">
@@ -163,7 +209,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
     <div style="display: flex; justify-content: center; overflow-x: auto">
       
 
-<div style="width: 1280px; height: 760px; box-sizing: border-box; padding: 56px 80px 48px; background: #FFFFFF; font-family: 'Instrument Sans', sans-serif; color: #3B322C; display: flex; flex-direction: column; gap: 28px">
+<div id="ad-demo" style="width: 1280px; height: 760px; box-sizing: border-box; padding: 56px 80px 48px; background: #FFFFFF; font-family: 'Instrument Sans', sans-serif; color: #3B322C; display: flex; flex-direction: column; gap: 28px">
 
   <div style="display: flex; justify-content: space-between; align-items: flex-end">
     <div style="display: flex; flex-direction: column; gap: 10px">
@@ -205,7 +251,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
 
   <div style="display: flex; justify-content: space-between; align-items: center">
     <p style="margin: 0; font-size: 13px; color: #5E5650; display: flex; align-items: center; gap: 10px"><svg width="22" height="14" viewBox="0 0 34 14" fill="none" stroke="#3B322C" stroke-width="1.4" aria-hidden="true"><path d="M1 7h32M27 1l6 6-6 6M7 1L1 7l6 6"></path></svg>Arraste a linha. No celular, com o dedo; no teclado, com as setas.</p>
-    <p style="margin: 0; font-size: 13px; color: #5E5650">Substitui os dois cards parados de hoje</p>
+    
   </div>
 </div>
 
@@ -213,7 +259,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
   </div>
 
   <div style="background: #EFE6DB; padding: 170px 0">
-    <div class="wrap" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 28px">
+    <div class="wrap qgrid" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 28px">
       <div style="grid-column: 2 / span 10; display: flex; flex-direction: column; gap: 56px">
         <blockquote class="bd" style="margin: 0; font-size: clamp(36px, 4.2vw, 62px); line-height: 1.12; font-weight: 400; font-style: italic; min-height: 3.5em">“<span id="q-text">Em apenas uma hora por semana, você nos ajuda a desacelerar, refletir e cuidar de nós mesmas.</span>”</blockquote>
         <div style="display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; border-top: 1px solid #3B322C; padding-top: 26px">
@@ -302,7 +348,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
         <span>Miami, Flórida</span>
         <span style="display: flex; gap: 32px; flex-wrap: wrap"><a href="#" style="text-decoration: none">Instagram</a><a href="#historia" style="text-decoration: none">História</a><a href="#metodo" style="text-decoration: none">Método</a><a href="#formatos" style="text-decoration: none">Formatos</a></span>
       </div>
-      <p class="bd" style="margin: 0; font-size: clamp(80px, 15vw, 228px); line-height: 0.8; letter-spacing: -0.045em; color: #3B322C; white-space: nowrap">Flavia <em style="color: #8C6F3E">Duarte</em></p>
+      <p class="bd footname" style="margin: 0; font-size: clamp(80px, 15vw, 228px); line-height: 0.8; letter-spacing: -0.045em; color: #3B322C; white-space: nowrap">Flavia <em style="color: #8C6F3E">Duarte</em></p>
       <p style="margin: 0; font-size: 13px; line-height: 1.7; max-width: 820px">O Mulher Se Cuida! Club é um espaço de desenvolvimento pessoal e não substitui acompanhamento psicológico ou médico. Em situação de violência, procure ajuda: nos EUA, 1-800-799-7233; no Brasil, Ligue 180. © 2026 Flavia Duarte.</p>
     </div>
   </div>
