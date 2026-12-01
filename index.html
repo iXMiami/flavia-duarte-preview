@@ -24,7 +24,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
 .cta2{display:inline-block;padding:17px 0;color:#3B322C;font-size:15px;text-decoration:none;border-bottom:1px solid #3B322C}
 </style>
 <style>
-.lang{display:inline-flex;gap:10px;align-items:center}.lang button{background:none;border:0;border-bottom:1px solid transparent;padding:6px 2px;min-height:32px;font:inherit;font-size:13px;letter-spacing:.06em;cursor:pointer;color:#8A8178}
+.lang{display:inline-flex!important;gap:12px;align-items:center;visibility:visible!important;opacity:1!important}.lang a{display:inline-block!important}
 @media (max-width: 760px){
   .wrap{padding:0 22px!important}
   .hero{height:auto!important;display:flex;flex-direction:column;overflow:visible!important}
@@ -82,7 +82,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
         <a href="#historia" class="nl" style="text-decoration: none">História</a>
         <a href="#metodo" class="nl" style="text-decoration: none">Método</a>
         <a href="#formatos" class="nl" style="text-decoration: none">Formatos</a>
-        <span class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-l="pt" lang="pt-BR">PT</button><button type="button" data-l="en" lang="en">EN</button><button type="button" data-l="es" lang="es">ES</button></span><a href="#comece" style="text-decoration: none; border-bottom: 1px solid #3B322C">Entrar no Club</a>
+        <span class="lang" aria-label="Idioma / Language"><a href="?lang=pt" data-l="pt" hreflang="pt-BR" style="color: #3B322C; text-decoration: none; font-size: 13px; letter-spacing: 0.06em; padding: 6px 2px; border-bottom: 1px solid transparent">PT</a><a href="?lang=en" data-l="en" hreflang="en" style="color: #8A8178; text-decoration: none; font-size: 13px; letter-spacing: 0.06em; padding: 6px 2px; border-bottom: 1px solid transparent">EN</a><a href="?lang=es" data-l="es" hreflang="es" style="color: #8A8178; text-decoration: none; font-size: 13px; letter-spacing: 0.06em; padding: 6px 2px; border-bottom: 1px solid transparent">ES</a></span><a href="#comece" style="text-decoration: none; border-bottom: 1px solid #3B322C">Entrar no Club</a>
       </div>
     </div>
     <img class="hero-img" src="img/white.jpg" alt="Flavia Duarte sorrindo, de blusa branca, com a mão no queixo" style="position: absolute; z-index: 0; top: 0; left: 56%; width: 38%; min-width: 300px; height: 100%; object-fit: cover; object-position: 50% 22%">
@@ -388,10 +388,10 @@ var UI={"pt": {"of": "de", "more_today": "Mais hoje", "more_before": "Mais antes
     document.documentElement.lang={pt:'pt-BR',en:'en',es:'es'}[l];
     document.title=i<0?title0:T[title0][i];if(desc)desc.content=UI[l].desc;
     sq(q);adLabel();
-    document.querySelectorAll('.lang button').forEach(function(b){var on=b.dataset.l===l;b.setAttribute('aria-pressed',on);b.style.borderBottomColor=on?'#B8975A':'transparent';b.style.color=on?'#3B322C':'#8A8178';});
+    document.querySelectorAll('.lang a').forEach(function(b){var on=b.dataset.l===l;if(on)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');b.style.borderBottomColor=on?'#B8975A':'transparent';b.style.color=on?'#3B322C':'#8A8178';});
     try{localStorage.setItem('fd-lang',l)}catch(e){}
   }
-  document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){setLang(b.dataset.l)}});
+  document.querySelectorAll('.lang a').forEach(function(b){b.onclick=function(e){e.preventDefault();setLang(b.dataset.l);try{history.replaceState(null,'','?lang='+b.dataset.l)}catch(x){}}});
   var start='pt';try{var u=new URLSearchParams(location.search).get('lang');start=u||localStorage.getItem('fd-lang')||'';}catch(e){}
   if(!LI.hasOwnProperty(start)){var nl=(navigator.language||'pt').slice(0,2);start=LI.hasOwnProperty(nl)?nl:'pt';}
   setLang(start);
