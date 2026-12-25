@@ -109,13 +109,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
   #ad-bbox p:first-child,#ad-tbox p:first-child{font-size:min(64px,6.5svh)!important}
   #cases .wrap>div{gap:min(56px,6svh)!important}
   #cases blockquote{font-size:min(4.2vw,7.4svh,62px)!important}
-  #formatos{padding:clamp(24px,4svh,48px) 0!important}
-  #formatos>.wrap:first-child{padding-bottom:min(28px,3svh)!important}
-  #formatos h2.bd{font-size:min(4.6vw,7svh,64px)!important;max-width:none!important}
-  #formatos>.wrap:nth-child(2){padding-bottom:0!important}
-  .fcard{height:calc(100svh - 190px);min-height:400px!important;flex-wrap:nowrap!important;margin-bottom:32px!important}
-  .fcard:nth-child(1){top:24px!important}.fcard:nth-child(2){top:44px!important}.fcard:nth-child(3){top:64px!important}
-  .fcard:nth-child(4){top:84px!important}.fcard:nth-child(5){top:104px!important}.fcard:nth-child(6){top:124px!important}
+  .fcard{flex-wrap:nowrap!important}
   .fcard>div{padding:min(52px,5svh) min(52px,4vw)!important;gap:16px!important;flex:1 1 0!important}
   .fcard>div>div{gap:min(18px,2svh)!important}
   .fcard p.bd{font-size:min(4.6vw,8svh,68px)!important}
@@ -161,11 +155,11 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
   #h-track>div>div>div{gap:10px!important}
   #ad-demo>div:nth-child(2){height:max(380px,54svh)!important}
   .qgrid>*{gap:24px!important}
-  #formatos{padding:44px 0 20px!important}#formatos>.wrap:first-child{padding-bottom:20px!important}#formatos .lb{margin:0}
-  .fcard{top:12px!important;margin-bottom:20px!important;max-height:calc(100svh - 24px)}
-  .fcard>div:first-child{padding:22px!important;gap:12px!important;flex:1 1 100%!important}
+  #formatos .lb{margin:0}
+  .fcard>div:first-child{padding:22px!important;gap:12px!important;flex:0 0 auto!important}
   .fcard>div>div{gap:10px!important}
-  .fcard>img{min-height:0!important;height:36svh;max-height:320px!important;flex:1 1 100%!important}
+  .fcard{flex-direction:column!important;flex-wrap:nowrap!important}
+  .fcard>img{width:100%;min-height:0!important;max-height:none!important;flex:1 1 0!important}
   #livro .wrap{gap:26px!important}#livro .wrap>img{flex:none!important;width:min(100%,38svh)!important}#livro .wrap>div{gap:16px!important;flex:none!important;width:100%}
   #comprar .wrap{gap:22px!important}
   .buyrow{padding:14px 0!important;gap:4px 16px!important}.buyrow .bd{font-size:23px!important}.buyrow .cta{padding:12px 24px}.buyrow .cta2{padding:6px 0}
@@ -245,6 +239,21 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
   .ct-list{grid-template-columns:1fr;gap:14px}.ct-list a{padding-top:12px;gap:4px}.ct-list .bd{font-size:21px}
   .ct-name p{font-size:15.6vw}
   .ct-end{align-items:flex-start;gap:14px;padding-right:60px}.ct-end img{width:36px}.ct-end p{font-size:12px}
+}
+</style>
+<style>
+/* Formatos: todos os cartões têm a mesma altura e param no mesmo ponto, no centro da tela */
+#formatos{--gap:clamp(84px,14svh,140px);--h:max(400px,calc(100svh - 2*var(--gap)));--top:calc((100svh - var(--h))/2);--next:calc(var(--gap) + 40px)}
+#formatos>.wrap{display:flow-root;padding-top:0;padding-bottom:0}
+.fhead{position:sticky;top:0;box-sizing:border-box;height:var(--top);margin-bottom:calc(var(--h) + var(--next));display:flex;justify-content:space-between;align-items:center;gap:24px}
+.fhead h2{max-width:none!important;font-size:min(5vw,8svh,76px)!important}
+.fhead+.fcard{margin-top:calc(-1*(var(--h) + var(--next)))}
+.fcard{box-sizing:border-box;top:var(--top)!important;height:var(--h);min-height:0!important;max-height:none!important;margin-bottom:var(--next)!important;box-shadow:0 0 24px rgba(59,50,44,.05)!important}
+@media (max-width:760px){
+  #formatos{--gap:20px;--h:calc(100svh - 40px);--next:40px;padding-top:56px}
+  .fhead{position:static;height:auto;margin-bottom:24px;display:block}
+  .fhead h2{font-size:44px!important;margin-bottom:12px!important}
+  .fhead+.fcard{margin-top:0}
 }
 </style>
 </head>
@@ -478,12 +487,12 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
     </div>
   </div>
 
-  <div id="formatos" style="padding: 170px 0 90px">
-    <div class="wrap" style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; padding-bottom: 60px">
-      <h2 class="bd" style="margin: 0; font-size: clamp(48px, 5vw, 76px); line-height: 0.98; font-weight: 400; letter-spacing: -0.02em; max-width: 640px">Seis maneiras de começar</h2>
-      <p class="lb">Role para folhear</p>
-    </div>
-    <div class="wrap" style="padding-bottom: 40px">
+  <div id="formatos">
+    <div class="wrap">
+      <div class="fhead">
+        <h2 class="bd" style="margin: 0; font-size: clamp(48px, 5vw, 76px); line-height: 0.98; font-weight: 400; letter-spacing: -0.02em; max-width: 640px">Seis maneiras de começar</h2>
+        <p class="lb">Role para folhear</p>
+      </div>
       <div class="fcard" style="position: sticky; top: 0; margin-bottom: 48px; background: #FFFFFF; border: 1px solid #E6DACB; border-radius: 28px; box-shadow: 0 -12px 40px rgba(59, 50, 44, 0.08); overflow: hidden; display: flex; flex-wrap: wrap; min-height: 560px">
         <div style="flex: 1 1 420px; padding: 56px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 32px">
           <p class="lb">Toda segunda, ao vivo</p>
