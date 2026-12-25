@@ -7,7 +7,7 @@
 <meta name="description" content="Mentoria e encontros semanais para mulheres que decidiram se incluir na própria lista. Mulher Se Cuida! Club com Flavia Duarte.">
 <link rel="canonical" href="https://flaviaduarte.com/">
 <link rel="icon" type="image/png" href="img/favicon.png">
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&amp;family=Instrument+Sans:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&amp;family=Instrument+Sans:wght@400;500&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0}
 a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #B8975A;outline-offset:3px}
@@ -177,7 +177,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
 #agendar{background:#EFE6DB;color:#3B322C}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .ag{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);grid-template-areas:"head card" "carta card";grid-template-rows:1fr auto;gap:min(36px,4svh) min(72px,5vw)}
-.ag-head{grid-area:head;margin:0;align-self:start;font-size:min(9vw,18svh,142px);line-height:.88;font-style:italic;letter-spacing:-.04em}
+.ag-head{grid-area:head;margin:0;align-self:start;font-size:min(9vw,18svh,142px);line-height:.88;letter-spacing:-.04em}
 .ag-carta{grid-area:carta;display:flex;flex-direction:column;gap:min(16px,1.8svh);max-width:440px}
 .ag-carta p{margin:0;font-size:16px;line-height:1.6;color:#5E5650}
 .ag-carta .ag-lb{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#80622F}
@@ -235,7 +235,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
 .ct-list a{text-decoration:none;border-top:1px solid #B8975A;padding-top:min(20px,2.2svh);display:flex;flex-direction:column;gap:8px}
 .ct-list .bd{font-size:min(23px,1.9vw);overflow-wrap:anywhere}.ct-list a:hover .bd{color:#80622F}
 .ct-name p{margin:0;font-size:min(16vw,31svh,220px);line-height:.95;letter-spacing:-.045em;white-space:nowrap}
-.ct-name em{color:#8C6F3E}
+.ct-name span{color:#8C6F3E}
 .ct-end{display:flex;align-items:center;gap:24px;padding-right:170px}
 .ct-end img{width:48px;height:auto;flex:none}
 .ct-end p{margin:0;font-size:13px;line-height:1.6;max-width:820px;color:#5E5650}
@@ -322,7 +322,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
   <div style="display: flex; justify-content: space-between; align-items: flex-end">
     <div style="display: flex; flex-direction: column; gap: 10px">
       <p style="margin: 0; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 600; color: #3B322C">Minha história · capítulo <span id="h-ch">1</span> de 4</p>
-      <h2 style="margin: 0; font-family: 'Bodoni Moda', Georgia, serif; font-size: 44px; font-weight: 600; line-height: 1.05">Da mulher que se anulava <em style="color: #3B322C">à mulher que se escolhe.</em></h2>
+      <h2 style="margin: 0; font-family: 'Bodoni Moda', Georgia, serif; font-size: 44px; font-weight: 600; line-height: 1.05">Da mulher que se anulava <span style="color: #3B322C">à mulher que se escolhe.</span></h2>
     </div>
     <div style="display: flex; gap: 10px">
       <button type="button" aria-label="Capítulo anterior" id="h-prev" style="width: 52px; height: 52px; border-radius: 999px; border: 1px solid #3B322C; background: transparent; color: #3B322C; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
@@ -417,7 +417,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
   <div style="display: flex; justify-content: space-between; align-items: flex-end">
     <div style="display: flex; flex-direction: column; gap: 10px">
       <p style="margin: 0; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 600; color: #3B322C">A virada</p>
-      <h2 style="margin: 0; font-family: 'Bodoni Moda', Georgia, serif; font-size: 44px; font-weight: 600; line-height: 1.05">Arraste e veja quem ela <em style="color: #3B322C">escolheu ser.</em></h2>
+      <h2 style="margin: 0; font-family: 'Bodoni Moda', Georgia, serif; font-size: 44px; font-weight: 600; line-height: 1.05">Arraste e veja quem ela <span style="color: #3B322C">escolheu ser.</span></h2>
     </div>
     <p style="margin: 0; font-size: 13px; color: #5E5650"><span id="ad-label">Metade e metade</span></p>
   </div>
@@ -465,7 +465,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
     <div class="wrap qgrid" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 28px">
       <div style="grid-column: 2 / span 10; display: flex; flex-direction: column; gap: 56px">
         <p class="lb" style="letter-spacing: 0.18em; text-transform: uppercase; font-size: 12px">Histórias de quem se escolheu</p>
-        <blockquote class="bd" style="margin: 0; font-size: clamp(36px, 4.2vw, 62px); line-height: 1.12; font-weight: 400; font-style: italic; min-height: 3.5em">“<span id="q-text">Em apenas uma hora por semana, você nos ajuda a desacelerar, refletir e cuidar de nós mesmas.</span>”</blockquote>
+        <blockquote class="bd" style="margin: 0; font-size: clamp(36px, 4.2vw, 62px); line-height: 1.12; font-weight: 400; min-height: 3.5em">“<span id="q-text">Em apenas uma hora por semana, você nos ajuda a desacelerar, refletir e cuidar de nós mesmas.</span>”</blockquote>
         <div style="display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; border-top: 1px solid #3B322C; padding-top: 26px">
           <p style="margin: 0; font-size: 16px"><span id="q-author">Hemily Abreu</span>, participante do Club</p>
           <div style="display: flex; align-items: center; gap: 20px">
@@ -560,8 +560,8 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
       <img src="img/livro.jpg" alt="Capa do livro Mulher Se Cuida!, de Flavia Duarte" style="flex: 1 1 380px; min-width: 0; max-width: 520px; width: 100%; aspect-ratio: 1; object-fit: cover">
       <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 28px; max-width: 560px">
         <p style="margin: 0; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #D9BE8C">O livro</p>
-        <h2 class="bd" style="margin: 0; font-size: clamp(56px, 6vw, 92px); line-height: 0.92; font-weight: 400; letter-spacing: -0.02em">Mulher <em style="color: #D9BE8C">Se Cuida!</em></h2>
-        <p class="bd" style="margin: 0; font-size: 24px; line-height: 1.35; font-style: italic; color: #F6EDE1">O amor e o respeito que você tanto deseja, estão aí dentro de você.</p>
+        <h2 class="bd" style="margin: 0; font-size: clamp(56px, 6vw, 92px); line-height: 0.92; font-weight: 400; letter-spacing: -0.02em">Mulher <span style="color: #D9BE8C">Se Cuida!</span></h2>
+        <p class="bd" style="margin: 0; font-size: 24px; line-height: 1.35; color: #F6EDE1">O amor e o respeito que você tanto deseja, estão aí dentro de você.</p>
         <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #E3D3C2">Um convite para você se colocar na sua lista de prioridades. Garanta o seu exemplar autografado.</p>
         <div style="display: flex; gap: 28px; align-items: center; flex-wrap: wrap">
           <a href="#" data-buy="livro" style="display: inline-block; padding: 18px 34px; background: #D9BE8C; color: #3B1A1E; font-size: 15px; text-decoration: none">Comprar o livro</a>
@@ -652,7 +652,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
         <nav><a href="#historia">História</a><a href="#metodo">Método</a><a href="#formatos">Formatos</a><a href="#livro">Livro</a><a href="#agendar">Agendar</a></nav>
       </div>
       <div class="ct-list"><a href="https://wa.me/17864860631" target="_blank" rel="noopener"><span class="lb">WhatsApp</span><span class="bd">+1 (786) 486-0631</span></a><a href="https://instagram.com/movimentomulhersecuida" target="_blank" rel="noopener"><span class="lb">Instagram</span><span class="bd">@movimentomulhersecuida</span></a><a href="mailto:duarteconsultinc@gmail.com"><span class="lb">Email</span><span class="bd">duarteconsultinc@gmail.com</span></a></div>
-      <div class="ct-name"><p class="bd">Flavia <em>Duarte</em></p></div>
+      <div class="ct-name"><p class="bd">Flavia <span>Duarte</span></p></div>
       <div class="ct-end"><img src="img/simbolo.png" alt=""><p>O Mulher Se Cuida! Club é um espaço de desenvolvimento pessoal e não substitui acompanhamento psicológico ou médico. Em situação de violência, procure ajuda: nos EUA, 1-800-799-7233; no Brasil, Ligue 180. © 2026 Flavia Duarte.</p></div>
     </div>
   </div>
