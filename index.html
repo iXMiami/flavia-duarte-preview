@@ -24,11 +24,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="img/white.webp" fetchpriority="high">
-<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&amp;family=Instrument+Sans:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&amp;family=Bodoni+Moda:opsz,wght@6..96,400&amp;family=Instrument+Sans:wght@400;500&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0}
 a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #B8975A;outline-offset:3px}
 .bd{font-family:'Gilda Display',Georgia,serif;font-synthesis:none}
+/* Só o nome grande da abertura usa Bodoni Moda; logo e títulos usam Gilda Display */
+.hero-name{font-family:'Bodoni Moda',Didot,Georgia,serif;font-optical-sizing:auto}
 .lb{margin:0;font-size:14px;color:#5E5650}
 .wrap{max-width:1320px;margin:0 auto;padding:0 56px;box-sizing:border-box}
 .ph{display:flex;align-items:flex-end;box-sizing:border-box;padding:20px;font-size:12px}
@@ -103,7 +105,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
   .scr>.wrap{width:100%}
   .scr h2.bd{font-size:min(4.8vw,8svh,72px)!important}
   .hero{height:100vh!important;height:100svh!important;min-height:580px}
-  .hero-name{top:max(112px,17svh)!important;font-size:min(16.6vw,23svh,212px)!important}
+  .hero-name{top:max(112px,17svh)!important;font-size:min(18.5vw,25svh,228px)!important}
   .hero-txt{bottom:6svh!important;gap:min(28px,3svh)!important}
   .intro.scr{display:grid!important;grid-template-rows:auto auto;align-content:center;column-gap:28px;row-gap:min(36px,4svh)!important}
   .intro>img{grid-column:1 / span 5!important;grid-row:1 / span 2;height:min(78svh,760px)!important;margin:0!important;align-self:center}
@@ -141,7 +143,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
   #comprar .buyrow+p{padding-top:min(22px,2svh)!important}
 }
 @media (min-width: 761px) and (max-width: 1240px){
-  .hero-name{top:158px!important;font-size:min(16vw,20.5svh,190px)!important}
+  .hero-name{top:158px!important;font-size:min(17vw,22svh,200px)!important}
   #comprar .wrap{gap:14px!important}#comprar .wrap>div:first-child{gap:10px 40px!important}#comprar .wrap>div:first-child>p{max-width:none!important}
   .buyrow .bd{font-size:24px!important}.buyrow{padding:6px 0!important}
 }
@@ -285,10 +287,10 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
 @media (min-width:761px){
   .hero .nav{max-width:none;padding-left:56px;padding-right:6%}
   .hero .navlinks{padding-right:0!important}
-  .hero-name{left:calc(56px - .045em)!important}
+  .hero-name{left:54px!important}
 }
 @media (min-width:761px) and (max-width:1240px){.hero .navlinks{padding-left:0!important}.ag-head{font-size:min(8vw,15svh,120px)}#agendar .ag-card{padding-top:20px!important;padding-bottom:20px!important}#livro.scr{padding-top:32px!important;padding-bottom:32px!important}.ag-card h2.bd{font-size:min(3vw,4.8svh,40px)!important}}
-@media (max-width:760px){.hero-name{padding:0 0 0 calc(22px - .045em)!important}}
+@media (max-width:760px){.hero-name{padding:0 21px!important}}
 </style>
 </head>
 <body>
@@ -307,7 +309,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
       </div>
     </div>
     <img class="hero-img" src="img/white.webp" alt="Flavia Duarte sorrindo, de blusa branca, com a mão no queixo" style="position: absolute; z-index: 0; top: 112px; left: 56%; width: 38%; min-width: 300px; height: calc(100% - 112px); object-fit: cover; object-position: 50% 0" width="1087" height="1447" fetchpriority="high">
-    <h1 class="bd hero-name" style="position: absolute; z-index: 2; left: 40px; right: 40px; top: 210px; margin: 0; font-size: clamp(120px, 18.5vw, 228px); line-height: 0.92; font-weight: 400; letter-spacing: -0.01em; color: #3B322C">
+    <h1 class="bd hero-name" style="position: absolute; z-index: 2; left: 40px; right: 40px; top: 210px; margin: 0; font-size: clamp(120px, 18.5vw, 228px); line-height: 0.86; font-weight: 400; letter-spacing: -0.045em; color: #3B322C">
       <span class="ln"><span>Flavia</span></span>
       <span class="ln"><span style="padding-left: 22vw">Duarte</span></span>
     </h1>
