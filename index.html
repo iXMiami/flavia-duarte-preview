@@ -281,6 +281,14 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline
 .navlinks>a{padding-top:4px!important;padding-bottom:4px!important}
 .ag-carta>a,.ct-sign a{display:inline-block;padding:4px 0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}html{scroll-behavior:auto!important}}
+/* Abertura: logo, nome e texto na mesma linha à esquerda; o menu termina onde a foto termina */
+@media (min-width:761px){
+  .hero .nav{max-width:none;padding-left:56px;padding-right:6%}
+  .hero .navlinks{padding-right:0!important}
+  .hero-name{left:54px!important}
+}
+@media (min-width:761px) and (max-width:1240px){.hero .navlinks{padding-left:0!important}}
+@media (max-width:760px){.hero-name{padding:0 21px!important}}
 </style>
 </head>
 <body>
